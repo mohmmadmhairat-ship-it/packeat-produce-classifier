@@ -61,14 +61,15 @@ pip install streamlit torch torchvision pillow
 In app/streamlit_app.py, set WEIGHTS_DIR to the folder containing the best
 model weights, then:
 streamlit run app/streamlit_app.py
-
-
+```
 Upload a produce image, choose a backbone, and click Scan Item & Predict.
+
 🛠️ Tech Stack
 Deep learning: PyTorch, torchvision (transfer learning, AMP, schedulers)
 Data: pandas, scikit-learn (stratified splits), PIL
 App: Streamlit
 Visualization: matplotlib, seaborn
+
 🔮 Future Work
 Extend to all dataset classes (beyond the 6 selected species)
 ONNX/TensorRT export of EfficientNet-V2 for true edge deployment
