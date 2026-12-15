@@ -44,3 +44,36 @@ Key observations:
 - MobileNetV3, designed for mobile devices, was most sensitive to optimizer
   choice (SGD struggled at 94.8% vs AdamW 98.3%).
 
+## 🚀 Getting Started
+
+### 1. Training (notebook)
+Open `notebooks/training_pipeline.ipynb` in Jupyter/Colab/Kaggle. Update the
+`BASE_DIR` and `CSV_PATH` constants to point to your local copy of the dataset,
+then run all cells. The sweep trains 12 model variants and saves:
+
+- `all_models_experiments/` — every experimental checkpoint
+- `best_models_and_plots/` — best weights per architecture + learning curves
+
+### 2. Running the app
+```bash
+pip install streamlit torch torchvision pillow
+
+In app/streamlit_app.py, set WEIGHTS_DIR to the folder containing the best
+model weights, then:
+streamlit run app/streamlit_app.py
+
+
+Upload a produce image, choose a backbone, and click Scan Item & Predict.
+🛠️ Tech Stack
+Deep learning: PyTorch, torchvision (transfer learning, AMP, schedulers)
+Data: pandas, scikit-learn (stratified splits), PIL
+App: Streamlit
+Visualization: matplotlib, seaborn
+🔮 Future Work
+Extend to all dataset classes (beyond the 6 selected species)
+ONNX/TensorRT export of EfficientNet-V2 for true edge deployment
+Add test-set confusion matrix + per-class metrics to the app
+Explore test-time augmentation (TTA) for confidence calibration
+📄 License & Acknowledgements
+Dataset: [Packed Fruits and Vegetables Recognition Benchmark on Kaggle]
+(sergeynesteruk). Project developed as part of a university Deep Learning course.
