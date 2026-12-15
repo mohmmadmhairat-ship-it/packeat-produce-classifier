@@ -65,16 +65,26 @@ streamlit run app/streamlit_app.py
 Upload a produce image, choose a backbone, and click Scan Item & Predict.
 
 🛠️ Tech Stack
+
 Deep learning: PyTorch, torchvision (transfer learning, AMP, schedulers)
+
 Data: pandas, scikit-learn (stratified splits), PIL
+
 App: Streamlit
+
 Visualization: matplotlib, seaborn
 
 🔮 Future Work
+
 Extend to all dataset classes (beyond the 6 selected species)
+
 ONNX/TensorRT export of EfficientNet-V2 for true edge deployment
+
 Add test-set confusion matrix + per-class metrics to the app
+
 Explore test-time augmentation (TTA) for confidence calibration
+
 📄 License & Acknowledgements
+
 Dataset: [Packed Fruits and Vegetables Recognition Benchmark on Kaggle]
 (sergeynesteruk). Project developed as part of a university Deep Learning course.
